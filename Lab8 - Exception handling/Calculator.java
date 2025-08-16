@@ -1,0 +1,76 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package lab8;
+
+import java.io.*;
+import java.util.Scanner;
+class Calculator{
+    private int a;
+    private int b;
+    Calculator(int value1, int value2){
+        this.a = value1;
+        this.b = value2;
+    }
+    
+    public void Add(){
+        if(a >= 0 && b >= 0){
+            System.out.println(a+b);
+      }
+      else {
+         throw new ArithmeticException("values can't be negative for addition"); 
+      }
+    }
+    public void Subtract(){
+        if(a >= 0 && b >= 0){
+            System.out.println(a-b);
+      }
+      else {
+         throw new ArithmeticException("values can't be negative for Subtraction"); 
+      }
+    }
+    public void multiply(){
+        if(a != 0 && b != 0){
+            System.out.println(a*b);
+      }
+      else {
+         throw new ArithmeticException("values can't be zero for multiplication"); 
+      }
+    }
+    public void Division(){
+        if(a != 0 && b != 0){
+            System.out.println(a/b);
+      }
+      else {
+         throw new ArithmeticException("values can't be zero for Division"); 
+      }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+public class main{
+    public static void main(String []args){
+        Scanner in = new Scanner(System.in);
+        System.out.println("Values for Addition:");
+        Calculator obj1 = new Calculator(in.nextInt(),in.nextInt());
+        obj1.Add();
+        System.out.println("Values for Subtraction:");
+        Calculator obj2 = new Calculator(in.nextInt(),in.nextInt());
+        obj2.Subtract();
+        System.out.println("Values for Multiplication:");
+        Calculator obj3 = new Calculator(in.nextInt(),in.nextInt());
+        obj3.multiply();
+        System.out.println("Values for Division:");
+        Calculator obj4 = new Calculator(in.nextInt(),in.nextInt());
+        obj4.Division();
+    }
+}
